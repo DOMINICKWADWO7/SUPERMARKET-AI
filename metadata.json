@@ -1,0 +1,5 @@
+{
+  "name": "Supermarket Shopper List",
+  "description": "A simple and elegant application to keep track of your shopping items and their prices in both Ghana Cedis (GHS) and US Dollars (USD) while in the supermarket.",
+  "requestFramePermissions": []
+}
